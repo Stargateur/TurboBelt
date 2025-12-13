@@ -1,0 +1,5 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2025-10-22
+  Minor Features:
+    - Splitters can be connected to circuit network. (from 2.0.67)
