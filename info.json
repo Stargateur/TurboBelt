@@ -1,10 +1,17 @@
 {
   "name": "TurboBelt",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "Turbo Belt",
   "author": "Stargateur",
   "description": "Add space age turbo belt as standalone.",
   "factorio_version": "2.0",
   "freezing_required": true,
-  "dependencies": ["!space-age", "base", "?aai-loaders", "?deadlock-beltboxes-loaders"]
+  "dependencies": [
+    "!space-age",
+    "base",
+    "saplib",
+    "?aai-loaders",
+    "?deadlock-beltboxes-loaders",
+    "?lane-balancers"
+  ]
 }

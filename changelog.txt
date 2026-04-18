@@ -1,4 +1,16 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 2026-04-12
+  Features:
+    - Use of saplib
+  Minor Features:
+    - Lane balancer support
+  Changes:
+    - Follow recipe cost of original mod, I though I did that but no. Technically it's breacking
+      change but since it's a mod dep I will consider this as minor
+  Bugfixes:
+    - unlubricated_recipe now use crafting-with-fluid for aai-loaders
+---------------------------------------------------------------------------------------------------
 Version: 1.0.0
 Date: 2025-10-22
   Minor Features:
